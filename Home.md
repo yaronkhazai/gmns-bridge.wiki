@@ -3,7 +3,7 @@
 gmns-bridge is a small app that get the data saved in glucologweb (https://www.glucologweb.com/) and send it to Nightscout (http://www.nightscout.info/)
 the app can run anywhere and should be scheduled to run every few minutes
 
-the zipped file contains everything needed to run on aws Lambda(https://aws.amazon.com/lambda/) and design not to exceed the aws Free Tier
+the zipped file contains everything needed to run on aws Lambda(https://aws.amazon.com/lambda/) and designed not to exceed the aws Free Tier
 
 
 # installation guides
